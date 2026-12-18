@@ -1,36 +1,77 @@
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
+<div align="center">
 
-<p align="left"> 
-  Olá, me chamo Heitor tenho 30 anos, trabalho como Software Support a 6 Anos.
+# Heitor Henrique 👋
 
-  Sou profissional de Tecnologia da Informação, com experiência em Suporte de Sistemas N2, Sustentação de Aplicações e Operações SaaS, atuando na investigação de incidentes complexos, análise de causa raiz (RCA) e melhoria contínua de processos.
+### Software Support | Application Support | Database Administration
 
-Ao longo da minha trajetória, trabalhei com plataformas de alta disponibilidade e ambientes de grande volume transacional, incluindo soluções de saúde, serviços financeiros e integrações entre sistemas. Tenho experiência na identificação e resolução de falhas em aplicações, APIs, processamento de dados e rotinas críticas, sempre buscando garantir a estabilidade dos serviços e o cumprimento dos SLAs.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/heitor90henrique/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/heitorhsb)
 
-Minha atuação combina conhecimento técnico e visão operacional, com experiência em:
+</div>
 
-Banco de dados: SQL, PostgreSQL, Microsoft SQL Server, MySQL, análise de consistência de dados e otimização de consultas (SQL Tuning).
+---
 
-Automação e desenvolvimento: Python, JavaScript e automação de rotinas para monitoramento e análise de dados.
-APIs e integrações: investigação de falhas, testes e validações utilizando Postman.
+## 💻 Sobre mim
 
-Monitoramento e observabilidade: análise de logs, identificação de anomalias e acompanhamento de processos críticos.
+Profissional de Tecnologia da Informação com experiência em **Suporte N2, Sustentação de Aplicações e Administração de Sistemas**, atuando em ambientes SaaS e Fintech.
 
-Gestão de serviços: Jira Service Management, workflows, gestão de incidentes, SLA e documentação técnica.
-Plataformas corporativas: Salesforce, Microsoft Dynamics e ferramentas de análise de dados.
+Experiência em troubleshooting avançado, investigação de causa raiz (RCA), análise de logs, integrações entre sistemas e administração de bancos de dados.
 
+Tenho foco em automação, otimização de processos e melhoria contínua da estabilidade e eficiência das aplicações.
 
-Entre os resultados alcançados, destaco a redução de 25% no tempo médio de resolução de incidentes complexos, redução de 20% em retrabalho operacional e melhoria de 30% no tempo de análise de novos analistas, por meio da documentação de procedimentos e padronização de processos.
-Também possuo experiência na execução de mudanças em bancos de dados de produção (GMUDs), colaboração com equipes de Produto, Desenvolvimento, Infraestrutura e N3, além de elaboração de documentação técnica e bases de conhecimento.
+---
 
-Tenho interesse em desafios nas áreas de Application Support, Software Support, Production Support e Sustentação de Sistemas, buscando contribuir com a estabilidade das operações, eficiência técnica e evolução contínua dos produtos.
-</p>
+## 🛠️ Tecnologias e ferramentas
 
-<p align="left">
-  🦄 Linguagens:  <b>Python, Ruby e SQL </b>
-</p>
+<div align="center">
 
-<p align="left">
-  💼 Ferramentas: <b>Postman, Metabase, Jira, Zendesk e Excel </b>
-</p>
+### Linguagens e Banco de Dados
 
+<img src="https://skillicons.dev/icons?i=python,postgres,mysql,js,git" />
+
+### APIs, Monitoramento e Análise
+
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" />
+<img src="https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+
+### Plataformas e Gestão
+
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft_Dynamics-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
+
+</div>
+
+---
+
+## 🎯 Áreas de atuação
+
+- Software & Application Support (N2)
+- Troubleshooting e Root Cause Analysis (RCA)
+- Database Administration e SQL Tuning
+- Incident Management e SLA
+- Monitoramento e análise de logs
+- Integrações e APIs REST
+- Automação de processos com Python
+- Sustentação e administração de aplicações
+- Melhoria e otimização de processos
+
+---
+
+## 📫 Vamos nos conectar?
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/heitor90henrique/">
+  <img src="https://img.shields.io/badge/LinkedIn-Heitor_Henrique-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+</div>
+
+<div align="center">
+
+</div>
